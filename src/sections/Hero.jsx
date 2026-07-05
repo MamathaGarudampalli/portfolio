@@ -54,17 +54,12 @@ const Hero = () => {
                 variant="primary"
               />
             </a>
-            <a
-             href={personal.socials.resume}
-             download 
-             target="_blank"
-             rel="noopener noreferrer"
-            />
-
             <Button
-              text="📄 Download Resume"
-              variant="secondary"
-            />
+  text="📄 Download Resume"
+  variant="secondary"
+  href={personal.socials.resume}
+  download
+/>
           </div>
 
           {/* Tech Highlights */}

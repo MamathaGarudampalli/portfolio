@@ -23,7 +23,7 @@ const portfolioData = {
       hackerrank:
         "https://www.hackerrank.com/profile/mamathagarudamp1",
 
-      resume: "/Mamatha_Garudampalli_Resume.pdf",
+      resume: "/resume/Mamatha_Garudampalli_Resume.pdf",
     },
   },
 

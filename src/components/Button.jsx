@@ -2,6 +2,10 @@ const Button = ({
   text,
   variant = "primary",
   onClick,
+  href,
+  download = false,
+  target,
+  rel,
   type = "button",
 }) => {
   const baseClasses =
@@ -14,6 +18,20 @@ const Button = ({
     secondary:
       "border-2 border-blue-600 text-blue-600 hover:bg-blue-50 dark:border-blue-400 dark:text-blue-400 dark:hover:bg-slate-800",
   };
+
+  if (href) {
+    return (
+      <a
+        href={href}
+        download={download}
+        target={target}
+        rel={rel}
+        className={`${baseClasses} ${variants[variant]} inline-block`}
+      >
+        {text}
+      </a>
+    );
+  }
 
   return (
     <button
